@@ -1,34 +1,68 @@
 # Touch Sensor Circuit
+**Category:** Academic / project work  
+**Status:** Documentation scaffold — implementation and test evidence not yet available
 
-**Status:** Academic/project work. Implementation and test status must be verified before making completion claims.
+## Problem Statement
+Document a touch-sensor circuit without assuming the sensing technology or output interface.
 
-## Objective
+## Objectives
+- Identify the exact touch-sensing method.
+- Verify component values and supply requirements.
+- Explain output behavior and expected limits.
+- Provide evidence-based testing after implementation review.
 
-Document the touch sensing principle, circuit design, output behavior, components, and verified test results for this project.
+## Working Principle
+The exact sensing mechanism—capacitive, resistive, transistor, or IC-based—must be confirmed from the real schematic.
 
-## Components
+## System Architecture
+```mermaid
+flowchart LR
+  A[Touch/Contact Input] --> B[Sensor or Switching Stage]
+  B --> C[Output Indicator or Load Interface]
+```
 
-The verified component and equipment list will be added here. It is intentionally not populated from assumptions or unverified information.
+## Hardware Requirements
+No parts list is published until the physical implementation is verified.
 
 ## Circuit Diagram
-
-Add a clear and accurate circuit schematic when available.
+Not yet available. The schematic must show supply, sensing element, interface stage, and output stage.
 
 ## Source Code
+None included unless a programmable controller is confirmed.
 
-Include source code only if this implementation uses a programmable controller and the code has been reviewed.
+## Testing Procedure
+1. Inspect the circuit with power disconnected.
+2. Verify supply polarity and voltage limits.
+3. Apply the documented low-voltage supply.
+4. Observe response with a finger or approved conductive object.
+5. Record the sensor condition and output state.
 
-## Working Explanation
+**Test results:** Not yet published.
 
-Describe the sensing principle and output action after the implementation details are confirmed.
+## Applications
+- Educational human-interface demonstrations
+- Low-voltage switching studies
+- Sensing and debouncing practice
 
-## Testing Results
+## Limitations
+- Touch technology, threshold behavior, pin configuration, and noise immunity are not yet verified.
 
-No test results are published yet. Add measured data and observations only after verification.
+## Troubleshooting
+- Confirm the sensor input is not left floating.
+- Check supply and ground continuity.
+- Verify correct input threshold or pull configuration.
+- Inspect for moisture, contamination, or unverified conductive paths.
 
-## Repository Status
+## Future Scope
+- Add the verified schematic and parts list.
+- Add noise and false-trigger observations.
+- Add debouncing or threshold tuning if applicable.
 
-- Hardware status: Not yet verified
-- Source code: Not applicable or not yet documented
-- Circuit diagram: Not yet documented
-- Testing: Not yet documented
+## Roadmap
+- [ ] Identify sensing technology
+- [ ] Publish verified schematic
+- [ ] Document pin configuration
+- [ ] Record controlled observations
+
+## Changelog
+- **Initial:** Repository created with an evidence-safe project description.
