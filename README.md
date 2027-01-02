@@ -66,3 +66,13 @@ None included unless a programmable controller is confirmed.
 
 ## Changelog
 - **Initial:** Repository created with an evidence-safe project description.
+
+## Repository Structure
+
+- `README.md` - Project scope, architecture, requirements, testing, and roadmap
+- `CHANGELOG.md` - Documentation and release history
+- `CONTRIBUTING.md` - Evidence and verification rules
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Only verified sensing details and observations should be added.

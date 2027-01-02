@@ -1,0 +1,15 @@
+name: Documentation correction
+description: Report an unclear or incorrect project document
+title: "Documentation: "
+labels: ["documentation"]
+body:
+  - type: textarea
+    attributes:
+      label: Problem
+      description: Describe the incorrect or missing information.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Evidence
+      description: Link or describe the source used to verify the correction.
